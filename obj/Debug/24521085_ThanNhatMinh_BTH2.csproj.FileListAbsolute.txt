@@ -1,0 +1,8 @@
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\bin\Debug\24521085_ThanNhatMinh_BTH2.exe.config
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\bin\Debug\24521085_ThanNhatMinh_BTH2.exe
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\bin\Debug\24521085_ThanNhatMinh_BTH2.pdb
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\obj\Debug\24521085_ThanNhatMinh_BTH2.csproj.AssemblyReference.cache
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\obj\Debug\24521085_ThanNhatMinh_BTH2.csproj.CoreCompileInputs.cache
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\obj\Debug\24521085_ThanNhatMinh_BTH2.exe
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\obj\Debug\24521085_ThanNhatMinh_BTH2.pdb
+C:\Users\thann\Documents\LTTQ\24521085_ThanNhatMinh_BTH2\obj\Debug\24521085_ThanNhatMinh_BTH2.exe.config
