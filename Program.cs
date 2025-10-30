@@ -40,14 +40,14 @@ namespace MenuProject
                         Bai03 bt3 = new Bai03();
                         bt3.Run();
                         break;
-                    //case "4":
-                    //    Bai04 bt4 = new Bai04();
-                    //    bt4.Run();
-                    //    break;
-                    //case "5":
-                    //    Bai05 bt5 = new Bai05();
-                    //    bt5.Run();
-                    //    break;
+                    case "4":
+                        Bai04 bt4 = new Bai04();
+                        bt4.Run();
+                        break;
+                    case "5":
+                        Bai05 bt5 = new Bai05();
+                        bt5.Run();
+                        break;
                     case "0":
                         dangChay = false;
                         Console.WriteLine("Đang thoát chương trình... Tạm biệt!");

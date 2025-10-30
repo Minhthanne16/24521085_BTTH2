@@ -1,6 +1,6 @@
 ﻿using System;
-using System.IO; // Cần thiết để làm việc với thư mục và tệp tin
-using System.Globalization; // Cần thiết cho định dạng số (N0)
+using System.IO;
+using System.Globalization; 
 
 namespace MenuProject
 {
