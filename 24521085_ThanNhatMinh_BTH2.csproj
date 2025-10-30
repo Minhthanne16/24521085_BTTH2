@@ -48,7 +48,7 @@
     <Compile Include="Bai03.cs" />
     <Compile Include="Bai04.cs" />
     <Compile Include="Bai05.cs" />
-    <Compile Include="CBatDongSan.cs" />
+    <Compile Include="CKhuDat.cs" />
     <Compile Include="CPhanSo.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
